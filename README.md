@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello, I'm JohnTate13434 🧪
 
-<!--
-**JohnTate13434/JohnTate13434** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Talk is cheap, show me the code. Game developer.
 
-Here are some ideas to get you started:
+> Full-stack developer | Python & SQL. Writing more Bash. Enjoys hiking and plants.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Big on CTFs. A firm believer in good documentation.
+
+**What are you interested in?**
+Mostly testing, open source and open source.
+
+**What do you do?**
+I'm a game developer. Talk is cheap, show me the code. Based in Cork, Ireland.
+
+**What are you working on right now?**
+Exploring CSS; Learning OCaml and C.
+
+**What do you work with?**
+TypeScript & React, R, Bash, Go, C++, Scala.
